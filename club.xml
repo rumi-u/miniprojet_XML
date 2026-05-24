@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<club nom="Info_Tech"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="club.xsd">
+
+    <categories>
+
+        <categorie id="C1" libelle="Intelligence Artificielle"/>
+        <categorie id="C2" libelle="Développement Web"/>
+        <categorie id="C3" libelle="Cybersécurité"/>
+
+    </categories>
+
+    <membres>
+
+        <membre id="M001" categorieRef="C1">
+            <nom>Benali</nom>
+            <prenom>Ahmed</prenom>
+            <email>ahmed.benali@club.dz</email>
+        </membre>
+
+        <membre id="M002" categorieRef="C1">
+            <nom>Saadi</nom>
+            <prenom>Lina</prenom>
+            <email>lina.saadi@club.dz</email>
+        </membre>
+
+        <membre id="M003" categorieRef="C2">
+            <nom>Khelif</nom>
+            <prenom>Sara</prenom>
+            <email>sara.khelif@club.dz</email>
+        </membre>
+
+        <membre id="M004" categorieRef="C2">
+            <nom>Rahmani</nom>
+            <prenom>Yacine</prenom>
+            <email>yacine.rahmani@club.dz</email>
+        </membre>
+
+        <membre id="M005" categorieRef="C3">
+            <nom>Messaoud</nom>
+            <prenom>Rayane</prenom>
+            <email>rayane.messaoud@club.dz</email>
+        </membre>
+
+        <membre id="M006" categorieRef="C3">
+            <nom>Amrani</nom>
+            <prenom>Nour</prenom>
+            <email>nour.amrani@club.dz</email>
+        </membre>
+
+        <membre id="M007" categorieRef="C1">
+            <nom>Ferhat</nom>
+            <prenom>Imene</prenom>
+            <email>imene.ferhat@club.dz</email>
+        </membre>
+
+        <membre id="M008" categorieRef="C2">
+            <nom>Bouzid</nom>
+            <prenom>Karim</prenom>
+            <email>karim.bouzid@club.dz</email>
+        </membre>
+
+    </membres>
+
+    <concours>
+
+        <concours id="CO1"
+                  categorieRef="C1"
+                  date="2025-05-10"
+                  coefficient="1.5">
+
+            <titre>AI Challenge 2025</titre>
+
+            <participants>
+
+                <participant membreRef="M001">
+                    <complexite>80</complexite>
+                    <tempsExecution>100</tempsExecution>
+                </participant>
+
+                <participant membreRef="M002">
+                    <complexite>90</complexite>
+                    <tempsExecution>120</tempsExecution>
+                </participant>
+
+                <participant membreRef="M007">
+                    <complexite>70</complexite>
+                    <tempsExecution>95</tempsExecution>
+                </participant>
+
+            </participants>
+
+        </concours>
+
+        <concours id="CO2"
+                  categorieRef="C2"
+                  date="2025-06-15"
+                  coefficient="2.0">
+
+            <titre>Web Dev Contest</titre>
+
+            <participants>
+
+                <participant membreRef="M003">
+                    <complexite>88</complexite>
+                    <tempsExecution>110</tempsExecution>
+                </participant>
+
+                <participant membreRef="M004">
+                    <complexite>92</complexite>
+                    <tempsExecution>105</tempsExecution>
+                </participant>
+
+                <participant membreRef="M008">
+                    <complexite>85</complexite>
+                    <tempsExecution>115</tempsExecution>
+                </participant>
+
+            </participants>
+
+        </concours>
+
+        <concours id="CO3"
+                  categorieRef="C3"
+                  date="2025-07-20"
+                  coefficient="1.8">
+
+            <titre>Cyber Security Cup</titre>
+
+            <participants>
+
+                <participant membreRef="M005">
+                    <complexite>95</complexite>
+                    <tempsExecution>100</tempsExecution>
+                </participant>
+
+                <participant membreRef="M006">
+                    <complexite>89</complexite>
+                    <tempsExecution>90</tempsExecution>
+                </participant>
+
+            </participants>
+
+        </concours>
+
+    </concours>
+
+</club>
